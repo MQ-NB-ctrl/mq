@@ -2,7 +2,7 @@
     "app": "mq",
     "name": "木琴",
     "maintenance": true,
-    "maintenance_msg": "木琴跑路了",
+    "maintenance_msg": "禁止在轮回/Re/Kill/SHENY/Wy/DG/LG等外挂群聊出现我的辅助",
     "version": "1.0.3",
     "file": "1.0.3_MQ.dll",
     "target": "MQ.dll",
